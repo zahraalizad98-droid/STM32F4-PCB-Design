@@ -37,7 +37,7 @@ KiCad
 PCB design completed. Physical manufacturing and hardware testing have not yet been performed.
 
 ## Acknowledgment
-This project was completed as a hands-on guided project based on Phil's Lab STM32 hardware design.
+This project was completed as a hands-on guided project.
 
 ## Author
 Zahra Alizade
